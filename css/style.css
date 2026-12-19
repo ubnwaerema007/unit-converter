@@ -23,16 +23,16 @@ main {
   display: flex;
   flex-direction: column;
   align-items: center;
-  background: #5800F8;
+  background: #0d0223;
   padding: 20px;
 }
 
 #numInput {
   width: 100px;
   height: 60px;
-  border: 2px solid #c78b8b;
+  border: 2px solid #a18585;
   border-radius: 8px;
-  background: #5800F8;
+  background: #0d0223;
   margin: 20px;
   color: #fff;
   text-align: center;

@@ -1,0 +1,78 @@
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #19202F;
+  text-align: center;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  color: #fff;
+}
+
+main {
+  width: min(90%, 450px);
+  border: 2px solid #19202f;
+  margin: 40px auto;
+  border-radius: 2px;
+  box-shadow: 0px 0px 3px 2px #fff;
+}
+
+.topContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: #5800F8;
+  padding: 20px;
+}
+
+#numInput {
+  width: 100px;
+  height: 60px;
+  border: 2px solid #c78b8b;
+  border-radius: 8px;
+  background: #5800F8;
+  margin: 20px;
+  color: #fff;
+  text-align: center;
+  font-size: 40px;
+  font-weight: bold;
+  padding-left: 15px;
+  box-shadow: 0px 0px 3px #f7f4f4;
+}
+
+button {
+  padding: 8px 25px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  color: #5800F8;
+  font-weight: bold;
+}
+
+button:hover {
+  transform: scale(1.05);
+  background: #077007;
+  color: #fff;
+}
+
+.resultContainer {
+  width: 100%;
+  background: #24245d;
+  border: 2px solid #24245d;
+}
+
+.resultDisplay {
+  width: 90%;
+  background: #345796;
+  margin: 25px auto;
+  padding: 15px;
+  border-radius: 5px;
+  box-shadow: 0px 0px 5px #f7f4f4;
+  font-size: 1.15rem;
+}
+
+p {
+  margin-top: 10px;
+}

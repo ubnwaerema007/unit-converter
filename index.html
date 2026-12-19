@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Unit Converter</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main>
+    <div class="topContainer">
+      <h1>Metric/Imperial Unit Conversion</h1>
+      <input type="number" id="numInput" name="number">
+      <button type="button" id="convertBtn">Convert</button>
+    </div>
+  
+    <div class="resultContainer">
+      <div id="lengthContainer" class="resultDisplay">
+        <h3>Length (Meter/Feet)</h3>
+        <p id="lengthResult"></p>
+      </div>
+      <div id="volumeContainer" class="resultDisplay">
+        <h3>Volume (Liters/Gallons)</h3>
+        <p id="volumeResult"></p>
+      </div>
+      <div id="massContainer" class="resultDisplay">
+        <h3>Mass (kilograms/Pounds)</h3>
+        <p id="massResult"></p>
+      </div>
+    </div>
+
+  </main>
+  <script src="js/app.js"></script>
+</body>
+</html>
